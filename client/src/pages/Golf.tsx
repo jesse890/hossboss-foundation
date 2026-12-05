@@ -81,7 +81,7 @@ export default function Golf() {
           <div className="bg-primary rounded-xl p-6 text-white">
             <p className="text-accent font-bold text-sm uppercase tracking-wider mb-2">Benefiting</p>
             <p className="font-semibold mb-3">MCVET — Maryland Center for Veterans Education and Training</p>
-            <p className="text-white/80 text-sm mb-4">In Jeff's name. Last year: $9,000 donated. Eight-year total: over $110,000.</p>
+            <p className="text-white/80 text-sm mb-4">In Jeff's name. This year: $15,000 donated. Nine-year total: over $124,000.</p>
             <p className="text-accent font-bold">Goal: $200,000</p>
           </div>
         </div>
