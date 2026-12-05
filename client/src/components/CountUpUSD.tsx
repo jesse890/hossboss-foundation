@@ -20,7 +20,7 @@ export function CountUpUSD({
   duration?: number;
   className?: string;
 }) {
-  const [display, setDisplay] = useState("$0.00");
+  const [display, setDisplay] = useState(`$${formatUSD(value)}`);
   const ref = useRef<HTMLSpanElement>(null);
   const hasAnimated = useRef(false);
 
@@ -41,6 +41,7 @@ export function CountUpUSD({
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !hasAnimated.current) {
