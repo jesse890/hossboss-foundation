@@ -10,7 +10,11 @@ export function Footer() {
             <h3 className="text-2xl font-bold text-white font-display">Hoss Boss Foundation</h3>
             <p className="text-primary-foreground/80 leading-relaxed text-sm">
               Supporting Veterans' mental health and education. Honoring the legacy of Captain Jeffery Howard Conord.
-            </p>
+            </p><p className="text-primary-foreground/80 leading-relaxed text-sm">
+  Hoss Boss Foundation is a 501(c)(3) nonprofit organization. Tax ID (EIN): 33-3582808.
+  hossbossfoundation.com is the official website of the Hoss Boss Foundation.
+  Officers: Jesse Kofler, President. Jason Dull, Co-chair. Sean Myketin, Treasurer.
+</p>
           </div>
 
           <div className="space-y-4">
@@ -28,7 +32,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent flex-shrink-0" />
-                <a href="mailto:jessekofler@gmail.com" className="hover:text-accent transition-colors" data-testid="link-email">jessekofler@gmail.com</a>
+                <a href="mailto:info@hossbossfoundation.com" className="hover:text-accent transition-colors" data-testid="link-email">info@hossbossfoundation.com</a>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent flex-shrink-0" />
@@ -36,7 +40,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <MapPin className="w-4 h-4 text-accent flex-shrink-0" />
-                <span>Chantilly, VA</span>
+                <span>42297 MADTURKEY RUN PL Chantilly, VA 20152</span>
               </li>
             </ul>
           </div>
